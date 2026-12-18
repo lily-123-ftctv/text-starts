@@ -1,0 +1,5 @@
+Hello, open source!
+This is a tiny sample file for text-stats.
+
+Try running:
+  python text_stats.py examples/sample.txt
