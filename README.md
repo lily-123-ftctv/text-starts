@@ -29,3 +29,9 @@ Non-empty   : 4
 ## License
 
 This project is licensed under the MIT License — see [LICENSE](LICENSE).
+
+```
+## 常见问题
+
+- 找不到文件时，请确认路径正确。
+```
