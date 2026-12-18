@@ -29,3 +29,19 @@ Non-empty   : 4
 ## License
 
 This project is licensed under the MIT License — see [LICENSE](LICENSE).
+
+```
+## 常见问题
+
+- 找不到文件时，请确认路径正确。
+```
+
+```
+## 安装
+
+无需安装依赖，直接运行即可：
+
+```bash
+git clone https://github.com/wpd623/text-starts.git
+cd text-starts
+```
