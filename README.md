@@ -52,5 +52,3 @@ cd text-starts
 ```bash
 python word_freq.py examples/sample.txt -k 3
 ```
-contribution
-contribution
