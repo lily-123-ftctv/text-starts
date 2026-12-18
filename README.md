@@ -45,3 +45,10 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE).
 git clone https://github.com/wpd623/text-starts.git
 cd text-starts
 ```
+
+```
+## 词频统计
+
+```bash
+python word_freq.py examples/sample.txt -k 3
+```
